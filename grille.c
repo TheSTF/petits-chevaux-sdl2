@@ -63,12 +63,18 @@ void dessiner_pions_plateau(SDL_Renderer *renderer, Joueur joueurs[]) {
 }
 
 int main(int argc, char* argv[]) {
+    (void)argc;
+    (void)argv;
     int nb_j = -1;
     printf("--- BIENVENUE DANS LES PETITS CHEVAUX ---\n");
     printf("Combien y a t'il de joueurs humains ? (0 a 4) : ");
     
     while (nb_j < 0 || nb_j > 4) {
-        scanf("%d", &nb_j);
+        if (scanf("%d", &nb_j) != 1) {
+            int ch;
+            while ((ch = getchar()) != '\n' && ch != EOF);
+            nb_j = -1;
+        }
     }
     int c_clavier;
     while ((c_clavier = getchar()) != '\n' && c_clavier != EOF);

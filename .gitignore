@@ -1,0 +1,13 @@
+# Binaires compilés & objets
+jeu_petits_chevaux
+*.o
+*.out
+*.exe
+build/
+
+# Fichiers temporaires éditeurs / OS
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/

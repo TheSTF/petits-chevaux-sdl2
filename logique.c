@@ -27,6 +27,7 @@ int tenter_sortie_ecurie(Pion *p, int resultat_de) {
             case VERT:  p->position = 11; break;
             case JAUNE: p->position = 24; break;
             case BLEU:  p->position = 37; break;
+            default:    break;
         }
         return 1;
     }

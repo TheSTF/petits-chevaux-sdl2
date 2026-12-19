@@ -67,8 +67,10 @@ static void case_rect(SDL_Renderer *r, int col, int lig, SDL_Color c) {
 static void triangle_fill(SDL_Renderer *r, int x1, int y1, int x2, int y2, int x3, int y3, SDL_Color c) {
     set_color(r, c);
     int minY = y1, maxY = y1;
-    if (y2 < minY) minY = y2; if (y3 < minY) minY = y3;
-    if (y2 > maxY) maxY = y2; if (y3 > maxY) maxY = y3;
+    if (y2 < minY) minY = y2;
+    if (y3 < minY) minY = y3;
+    if (y2 > maxY) maxY = y2;
+    if (y3 > maxY) maxY = y3;
 
     for (int y = minY; y <= maxY; y++) {
         int inter[3], n = 0;
