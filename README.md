@@ -63,8 +63,8 @@ L'intégralité des fonctions principales (`FP1`–`FP7`), des fonctions avancé
 | Membre | Rôle principal | Périmètre développé |
 | :--- | :--- | :--- |
 | **Bassirima SANOGO** | Logique du jeu & IA heuristique | Cases immunisées (`FP5`), générateur aléatoire de dé (`FP7`), moteur de décision IA (`FA2` : `tour_ia`, `evaluer_coup`) et rédaction du rapport technique |
-| **Amani ZERAMDINI** | Interface graphique SDL2 & Interactions | Rendu vectoriel du plateau (`FP2`), affichage du dé (`FP7`), surbrillance UI (`amani.c`) et *Mouse Picking* (`click.c`, `FP3`) |
-| **Exaucé MATEUS** | Moteur de règles & Collisions | Sortie d'écurie et relance (`FP1`), déplacements (`FP3`), détection des captures (`FP4`) et conditions exactes de fin de parcours (`FP6`) |
+| **Amani Z.** | Interface graphique SDL2 & Interactions | Rendu vectoriel du plateau (`FP2`), affichage du dé (`FP7`), surbrillance UI (`amani.c`) et *Mouse Picking* (`click.c`, `FP3`) |
+| **Exaucé M.** | Moteur de règles & Collisions | Sortie d'écurie et relance (`FP1`), déplacements (`FP3`), détection des captures (`FP4`) et conditions exactes de fin de parcours (`FP6`) |
 
 ### 2. Planification en 4 phases (Diagramme de Gantt : `27 avril – 28 mai 2026`)
 
